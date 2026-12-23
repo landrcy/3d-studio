@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0e13'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e5a93b' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23e5a93b'/%3E%3C/svg%3E" />
+    <title>3D Dissection Studio — Interactive Photorealistic WebGL Collection</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="theme-dark">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-copy">
+            <span class="brand-title">3D DISSECTION STUDIO</span>
+            <span class="brand-sub">Photorealistic Real-Time WebGL Exhibits</span>
+          </div>
+        </div>
+
+        <nav class="header-controls" aria-label="Gallery controls">
+          <div class="seg-control" role="group" aria-label="Preview state">
+            <button id="btn-view-assembled" class="seg-btn active" type="button">Assembled</button>
+            <button id="btn-view-dissected" class="seg-btn" type="button">Dissected</button>
+          </div>
+          <button id="btn-theme" class="theme-btn" type="button" aria-label="Toggle gallery theme">
+            <span id="theme-label">Gallery Light</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Editorial Hero -->
+      <section class="hero">
+        <div class="hero-kicker">
+          <span class="pulse-dot"></span>
+          <span>REAL-TIME PBR · STUDIO HDRI · INTERACTIVE ANATOMY &amp; KINEMATICS</span>
+        </div>
+        <h1>Inspect Every Part.<br />From the Inside Out.</h1>
+        <p class="hero-lead">
+          A curated exhibition of photorealistic 3D mechanical and biological specimens rendered live in your browser.
+          Orbit freely, peel layers apart, switch studio lighting, and inspect real-reference textures and live internal mechanisms.
+        </p>
+
+        <div class="toolbar">
+          <div class="filter-bar" role="tablist" aria-label="Filter exhibits by discipline">
+            <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true" type="button">
+              All Exhibits <span class="count">4</span>
+            </button>
+            <button class="filter-pill" data-filter="horology" role="tab" aria-selected="false" type="button">
+              Horology
+            </button>
+            <button class="filter-pill" data-filter="botany" role="tab" aria-selected="false" type="button">
+              Botany
+            </button>
+            <button class="filter-pill" data-filter="engineering" role="tab" aria-selected="false" type="button">
+              Engineering
+            </button>
+            <button class="filter-pill" data-filter="entomology" role="tab" aria-selected="false" type="button">
+              Entomology
+            </button>
+          </div>
+          <p class="hover-hint">Hover any exhibit card to preview its exploded dissection</p>
+        </div>
+      </section>
+
+      <!-- 2x2 Museum Gallery Grid -->
+      <section class="gallery-grid" aria-label="Interactive 3D Studio Exhibits">
+        <!-- 01: Omega Speedmaster Moonwatch -->
+        <article class="exhibit-card" data-category="horology" style="--card-accent: #d4a656">
+          <a class="card-media" href="https://landrcy.github.io/horology-studio/" target="_blank" rel="noopener">
+            <img
+              class="img-primary"
+              src="./assets/previews/watch_assembled.jpg"
+              alt="Omega Speedmaster Moonwatch 3D studio render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/watch_dissect.jpg"
+              alt="Omega Speedmaster Moonwatch exploded Calibre 3861 dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">01 · HOROLOGY</span>
+              <span class="mode-badge">29 Sub-Assemblies</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>Omega Speedmaster Moonwatch</h2>
+              <span class="spec-code">REF. 310.30.42.50.01.002 · CAL. 3861</span>
+            </div>
+            <p class="card-desc">
+              Full Co-Axial Master Chronometer chronograph with stepped matte dial, domed sapphire sandwich,
+              live chronograph pushers, oscillating balance wheel, Night Lume, Steel &amp; Leather straps, and 29-part axial separation.
+            </p>
+            <ul class="feature-tags">
+              <li>Live Chronograph &amp; Escapement</li>
+              <li>Axial &amp; Full Dissection</li>
+              <li>Night Lume &amp; Blueprint</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/horology-studio/" target="_blank" rel="noopener">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/horology-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: Cavendish Banana -->
+        <article class="exhibit-card" data-category="botany" style="--card-accent: #e5c245">
+          <a class="card-media" href="https://landrcy.github.io/banana-studio/" target="_blank" rel="noopener">
+            <img
+              class="img-primary"
+              src="./assets/previews/banana_assembled.jpg"
+              alt="Cavendish Banana 2K Photogrammetry peeled 3D render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/banana_dissect.jpg"
+              alt="Cavendish Banana anatomical layers exploded dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">02 · BOTANY</span>
+              <span class="mode-badge">2K Real 3D Scan</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>Cavendish Banana</h2>
+              <span class="spec-code">MUSA ACUMINATA · 2K PHOTOGRAMMETRY</span>
+            </div>
+            <p class="card-desc">
+              Real CC0 photogrammetry-scanned Cavendish banana featuring 2K diffuse, normal, and ARM maps, dynamic 5-petal
+              curling peel, fibrous endocarp pith, phloem strands, 3-carpel slice photography, live ripeness grading, and Full Bunch mode.
+            </p>
+            <ul class="feature-tags">
+              <li>Dynamic 5-Petal Peel</li>
+              <li>Green → Spotted Ripeness</li>
+              <li>Single &amp; Full Bunch</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/banana-studio/" target="_blank" rel="noopener">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/banana-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: 2.0L DOHC 16V Turbo Engine -->
+        <article class="exhibit-card" data-category="engineering" style="--card-accent: #e53935">
+          <a class="card-media" href="https://landrcy.github.io/engine-studio/" target="_blank" rel="noopener">
+            <img
+              class="img-primary"
+              src="./assets/previews/engine_assembled.jpg"
+              alt="2.0L DOHC 16V Turbo Inline-4 Engine 3D studio render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/engine_dissect.jpg"
+              alt="2.0L DOHC 16V Turbo Engine exploded mechanical dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">03 · ENGINEERING</span>
+              <span class="mode-badge">Live 4-Stroke Kinematics</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>2.0L DOHC 16V Turbo Engine</h2>
+              <span class="spec-code">INLINE-4 · 1-3-4-2 FIRING · FORGED INTERNALS</span>
+            </div>
+            <p class="card-desc">
+              Sand-cast aluminum open-deck block, wrinkle-red DOHC valve cover, exposed gold anodized cam sprockets,
+              16 animated valves with helical springs, live slider-crank forged pistons, combustion flashes, and heat-blued 4-into-1 turbocharger.
+            </p>
+            <ul class="feature-tags">
+              <li>Live RPM &amp; Cutaway Block</li>
+              <li>16 Animated Poppet Valves</li>
+              <li>Spinning Billet Turbo</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/engine-studio/" target="_blank" rel="noopener">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/engine-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: Aedes aegypti Mosquito -->
+        <article class="exhibit-card" data-category="entomology" style="--card-accent: #d93848">
+          <a class="card-media" href="https://landrcy.github.io/mosquito-studio/" target="_blank" rel="noopener">
+            <img
+              class="img-primary"
+              src="./assets/previews/mosquito_assembled.jpg"
+              alt="Aedes aegypti Yellow Fever Mosquito 3D macro render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/mosquito_dissect.jpg"
+              alt="Aedes aegypti Mosquito 8-system anatomical dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">04 · ENTOMOLOGY</span>
+              <span class="mode-badge">Macro Biological Rig</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>Yellow Fever Mosquito</h2>
+              <span class="spec-code">AEDES AEGYPTI · 6-STYLET FASCICLE</span>
+            </div>
+            <p class="card-desc">
+              Female macro specimen sculpted with overlapping chitin scales, silvery-white dorsal lyre thorax, hexagonal convex
+              compound eye ommatidia, iridescent photographic veined wings, retracting 6-stylet piercing proboscis, and live blood meal swelling.
+            </p>
+            <ul class="feature-tags">
+              <li>Live Blood Meal Engorgement</li>
+              <li>6-Stylet Proboscis Macro</li>
+              <li>Iridescent Flight &amp; Halteres</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/mosquito-studio/" target="_blank" rel="noopener">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/mosquito-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Craftsmanship Footer Strip -->
+      <section class="craft-strip" aria-label="Technical specifications">
+        <div class="craft-item">
+          <span class="craft-num">4</span>
+          <span class="craft-label">Interactive WebGL Studios</span>
+        </div>
+        <div class="craft-item">
+          <span class="craft-num">51</span>
+          <span class="craft-label">Dissectible Sub-Assemblies</span>
+        </div>
+        <div class="craft-item">
+          <span class="craft-num">PBR + HDRI</span>
+          <span class="craft-label">Real-Reference Studio Maps</span>
+        </div>
+        <div class="craft-item">
+          <span class="craft-num">3 Modes</span>
+          <span class="craft-label">Dark · Daylight · CAD Blueprint</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>3D Dissection Studio · Crafted with Three.js, TypeScript &amp; Studio HDRI PBR</span>
+        <a href="https://github.com/landrcy" target="_blank" rel="noopener">github.com/landrcy</a>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
