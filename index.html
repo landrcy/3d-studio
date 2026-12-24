@@ -48,7 +48,7 @@
         <div class="toolbar">
           <div class="filter-bar" role="tablist" aria-label="Filter exhibits by discipline">
             <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true" type="button">
-              All Exhibits <span class="count">6</span>
+              All Exhibits <span class="count">8</span>
             </button>
             <button class="filter-pill" data-filter="horology" role="tab" aria-selected="false" type="button">
               Horology
@@ -67,6 +67,12 @@
             </button>
             <button class="filter-pill" data-filter="anatomy" role="tab" aria-selected="false" type="button">
               Anatomy
+            </button>
+            <button class="filter-pill" data-filter="aerospace" role="tab" aria-selected="false" type="button">
+              Aerospace
+            </button>
+            <button class="filter-pill" data-filter="electronics" role="tab" aria-selected="false" type="button">
+              Electronics
             </button>
           </div>
           <p class="hover-hint">Hover any exhibit card to preview its exploded dissection</p>
@@ -256,13 +262,13 @@
           <a class="card-media" href="https://landrcy.github.io/camera-studio/">
             <img
               class="img-primary"
-              src="./assets/previews/camera_assembled.jpg"
+              src="./assets/previews/camera_assembled.jpg?v=2"
               alt="M6 35mm Rangefinder Camera and 50mm f/1.4 prime lens 3D studio render"
               loading="eager"
             />
             <img
               class="img-dissect"
-              src="./assets/previews/camera_dissect.jpg"
+              src="./assets/previews/camera_dissect.jpg?v=2"
               alt="M6 35mm Rangefinder Camera 27-part optical and mechanical dissection"
               loading="lazy"
             />
@@ -274,10 +280,10 @@
           <div class="card-body">
             <div class="card-head">
               <h2>M6 35mm Rangefinder &amp; 50mm f/1.4</h2>
-              <span class="spec-code">WETZLAR M6 · 6-ELEMENT OPTICAL STACK</span>
+              <span class="spec-code">WETZLAR M6 · SUMMILUX-M 1:1.4/50 ASPH.</span>
             </div>
             <p class="card-desc">
-              Satin bead-blasted chrome rangefinder wrapped in macro pebbled vulcanite leatherette with brass optical prism &amp; 5-gear escapement,
+              Micro-bead-blasted satin chrome rangefinder wrapped in real-photo jet-black vulcanite leatherette with brass optical prism &amp; 5-gear escapement,
               multi-coated emerald/magenta 50mm f/1.4 lens group, live 9-blade iris diaphragm, firing focal-plane shutter, and open-back 35mm film chamber.
             </p>
             <ul class="feature-tags">
@@ -300,13 +306,13 @@
           <a class="card-media" href="https://landrcy.github.io/heart-studio/">
             <img
               class="img-primary"
-              src="./assets/previews/heart_assembled.jpg"
+              src="./assets/previews/heart_assembled.jpg?v=3"
               alt="Anatomical Human Heart photorealistic wet myocardium 3D render"
               loading="eager"
             />
             <img
               class="img-dissect"
-              src="./assets/previews/heart_dissect.jpg"
+              src="./assets/previews/heart_dissect.jpg?v=3"
               alt="Anatomical Human Heart 22-part cardiac chamber and valve dissection"
               loading="lazy"
             />
@@ -321,8 +327,8 @@
               <span class="spec-code">4-CHAMBER MYOCARDIUM · 40–180 BPM CYCLE</span>
             </div>
             <p class="card-desc">
-              Real-reference wet myocardium &amp; golden subepicardial adipose specimen separating into 22 cardiac structures: translucent pericardium,
-              removable ventricular cutaway walls, 4 BPM-synchronized valves with chordae tendineae, hollow great vessels, coronary trees, conduction fibers, and O₂/CO₂ blood flow.
+              Real-specimen macro epicardium &amp; cobblestone golden subepicardial adipose model separating into 22 cardiac structures: translucent pericardium,
+              removable ventricular cutaway walls, 4 BPM-synchronized valves with chordae tendineae, hollow great vessels, branching coronary trees, and O₂/CO₂ blood flow.
             </p>
             <ul class="feature-tags">
               <li>4 Live Synchronized Valves</li>
@@ -338,16 +344,104 @@
             </div>
           </div>
         </article>
+
+        <!-- 07: High-Bypass Turbofan Jet Engine -->
+        <article class="exhibit-card" data-category="aerospace" style="--card-accent: #38bdf8">
+          <a class="card-media" href="https://landrcy.github.io/jet-engine-studio/">
+            <img
+              class="img-primary"
+              src="./assets/previews/jet_assembled.jpg"
+              alt="High-Bypass Turbofan Jet Engine TF-9X cutaway 3D aerospace render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/jet_dissect.jpg"
+              alt="High-Bypass Turbofan Jet Engine 33-part axial and radial aerospace dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">07 · AEROSPACE</span>
+              <span class="mode-badge">33 Separating Assemblies</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>High-Bypass Turbofan Jet Engine</h2>
+              <span class="spec-code">TURBOFAN TF-9X · 10:1 BYPASS · N1/N2 SPOOL</span>
+            </div>
+            <p class="card-desc">
+              Commercial high-bypass turbofan engine featuring 2×2 real carbon-weave cutaway nacelle, 20 S-swept wide-chord fan blades with titanium leading edges,
+              9 blued-steel axial compressor stages, perforated ceramic combustor with live glowing plasma flame, Inconel turbines, 12-petal chevron nozzle, and test stand.
+            </p>
+            <ul class="feature-tags">
+              <li>33 Separating Aerospace Parts</li>
+              <li>Live Twin-Spool N1/N2 Throttle</li>
+              <li>Cutaway &amp; Full Nacelle Modes</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/jet-engine-studio/">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/jet-engine-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08: Pro Wireless Controller X1 -->
+        <article class="exhibit-card" data-category="electronics" style="--card-accent: #22d3ee">
+          <a class="card-media" href="https://landrcy.github.io/controller-studio/">
+            <img
+              class="img-primary"
+              src="./assets/previews/controller_assembled.jpg"
+              alt="Pro Wireless Controller X1 photorealistic matte pearl ABS 3D hardware render"
+              loading="eager"
+            />
+            <img
+              class="img-dissect"
+              src="./assets/previews/controller_dissect.jpg"
+              alt="Pro Wireless Controller X1 34-part electronics and mechatronics dissection"
+              loading="lazy"
+            />
+            <div class="media-badges">
+              <span class="cat-badge">08 · ELECTRONICS</span>
+              <span class="mode-badge">34 Hardware Parts</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>Pro Wireless Controller X1</h2>
+              <span class="spec-code">HALL-EFFECT GIMBALS · ADAPTIVE TRIGGERS</span>
+            </div>
+            <p class="card-desc">
+              Ergonomically sculpted matte pearl-white ABS &amp; flush satin-black pro controller separating into 34 hardware parts: capacitive touchpad with cyan lightbars,
+              crystal face caps, sculpted 4-wedge D-pad, Hall-effect gimbals, motorized titanium adaptive trigger gearboxes, gold-trace multilayer PCB, copper voice-coil haptics, and Li-Po cell.
+            </p>
+            <ul class="feature-tags">
+              <li>34 Separating Hardware Parts</li>
+              <li>Live Adaptive Triggers &amp; Haptics</li>
+              <li>Gold-Trace PCB &amp; Hall Gimbals</li>
+            </ul>
+            <div class="card-actions">
+              <a class="launch-btn" href="https://landrcy.github.io/controller-studio/">
+                <span>Launch 3D Studio</span>
+                <span class="arrow">→</span>
+              </a>
+              <a class="repo-link" href="https://github.com/landrcy/controller-studio" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
       </section>
 
       <!-- Craftsmanship Footer Strip -->
       <section class="craft-strip" aria-label="Technical specifications">
         <div class="craft-item">
-          <span class="craft-num">6</span>
+          <span class="craft-num">8</span>
           <span class="craft-label">Interactive WebGL Studios</span>
         </div>
         <div class="craft-item">
-          <span class="craft-num">160+</span>
+          <span class="craft-num">225+</span>
           <span class="craft-label">Dissectible Sub-Assemblies</span>
         </div>
         <div class="craft-item">
